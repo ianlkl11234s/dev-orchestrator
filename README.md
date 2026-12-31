@@ -24,6 +24,13 @@ This is a personal tool that runs only on your own computer.
 - **It runs the commands you save.** Register only commands you trust.
 - **It does not find virtual environments.** For a Python project, write the full path to its program in the start command.
 
+## How it works
+
+- **Check a port three ways**: a number can be free on paper but busy on the computer. The app skips reserved ports and ports already assigned, then [tries to connect to see if something is listening](src/core/port_manager.py).
+- **Run any start command**: projects start in different ways. The app [passes your command to a shell under PM2](src/core/process_controller.py) and gives it the assigned port as `PORT`.
+- **Keep a way back**: one file holds all projects. Before saving a project change, the app [copies the file and keeps the last 10 copies](src/core/project_registry.py).
+- **One list for both entrances**: the dashboard and Claude use the same file. The Claude tools [read it again on each request](src/mcp_server/server.py), so they see changes made in the dashboard.
+
 ## Run it on your computer
 
 You need Python 3.10 or later, [Node.js](https://nodejs.org) and PM2. The commands below are for macOS or Linux.
