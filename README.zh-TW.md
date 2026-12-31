@@ -58,7 +58,7 @@ claude mcp add dev-orchestrator -s user -- "$PWD/.venv/bin/python" "$PWD/src/mcp
 
 ## 授權
 
-這個 repo 目前還沒有授權檔案，但 `pyproject.toml` 標示為 MIT。如果想拿程式去使用，請[先詢問](https://github.com/ianlkl11234s/dev-orchestrator/issues)。
+程式碼採用 [MIT 授權](LICENSE)。
 
 ---
 

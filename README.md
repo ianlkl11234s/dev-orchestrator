@@ -58,7 +58,7 @@ For more, see the [technical guide](docs/TECHNICAL.md), [MCP setup](docs/MCP_SET
 
 ## License
 
-This repository doesn't have a license file yet, although `pyproject.toml` names MIT. Please [ask first](https://github.com/ianlkl11234s/dev-orchestrator/issues) if you want to reuse the code.
+The code uses the [MIT License](LICENSE).
 
 ---
 
